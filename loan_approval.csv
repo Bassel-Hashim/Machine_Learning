@@ -1,0 +1,301 @@
+Age,Monthly_Income,Employment_Type,Education,Credit_Score,Loan_Approved
+38,14400,Salaried,Bachelor,640,0
+57,3500,Unemployed,Master,823,1
+29,4000,Self-Employed,High School,750,1
+64,3300,Unemployed,Bachelor,521,0
+,20000,Salaried,Master,737,1
+31,15800,Salaried,Bachelor,520,0
+46,10400,Freelancer,High School,669,0
+50,21300,Salaried,Master,559,0
+45,9500,Freelancer,Bachelor,643,0
+59,29500,Self-Employed,Master,725,1
+27,13500,Freelancer,Master,632,0
+48,7900,Freelancer,High School,717,1
+29,9900,,Bachelor,613,0
+29,1800,Unemployed,Bachelor,564,0
+53,16000,Freelancer,Bachelor,479,0
+56,17000,Salaried,Bachelor,600,0
+57,1800,Unemployed,Bachelor,635,0
+63,18800,Salaried,Bachelor,605,1
+45,5800,Freelancer,High School,576,0
+37,1500,Unemployed,High School,680,0
+27,14700,Self-Employed,Bachelor,716,0
+41,12800,Salaried,Bachelor,629,0
+51,12400,Freelancer,Bachelor,739,0
+43,6000,Salaried,High School,588,1
+55,9900,Salaried,High School,612,0
+49,13100,Salaried,Bachelor,655,0
+23,12100,Salaried,PhD,573,0
+45,5500,Freelancer,High School,590,0
+51,1500,Unemployed,High School,568,0
+27,6400,Self-Employed,High School,705,1
+30,14600,Salaried,Bachelor,662,1
+41,18300,Salaried,Bachelor,578,0
+21,10200,Salaried,Bachelor,567,1
+65,23600,Self-Employed,Bachelor,689,1
+53,41300,Self-Employed,PhD,625,1
+26,15500,Self-Employed,Bachelor,687,1
+38,2700,Unemployed,Bachelor,536,0
+36,17700,Salaried,Bachelor,768,1
+46,18900,Self-Employed,Bachelor,650,1
+61,11000,Salaried,High School,621,0
+37,18000,Salaried,PhD,724,1
+34,1600,Unemployed,Bachelor,647,0
+64,11400,Salaried,High School,650,0
+62,1600,Unemployed,High School,618,0
+57,10300,Salaried,High School,611,1
+47,36600,Self-Employed,Master,617,1
+33,26600,Self-Employed,Master,468,0
+38,7400,Salaried,High School,700,1
+44,27900,Self-Employed,Bachelor,637,1
+63,26400,Freelancer,Master,620,1
+41,3800,,Master,534,0
+,17500,Self-Employed,Bachelor,,0
+47,17000,Salaried,Bachelor,441,0
+41,7100,Self-Employed,High School,624,0
+,8200,Self-Employed,High School,,1
+26,6900,Freelancer,Bachelor,526,0
+22,7800,Salaried,High School,801,1
+53,18800,,Bachelor,702,1
+23,6800,Salaried,High School,631,0
+26,8900,Salaried,High School,556,0
+59,22800,Freelancer,Master,668,1
+32,6700,Salaried,High School,661,0
+57,11000,Salaried,High School,750,0
+23,12900,Self-Employed,Bachelor,732,1
+50,21100,Freelancer,Bachelor,619,1
+44,16200,Salaried,Bachelor,727,1
+28,,Salaried,Bachelor,652,1
+53,13700,Salaried,,629,1
+47,1500,Unemployed,High School,680,0
+33,20200,Self-Employed,Bachelor,655,1
+30,20000,Freelancer,Master,632,0
+56,11000,Salaried,Bachelor,627,1
+41,9400,Salaried,High School,554,0
+44,27000,Self-Employed,Master,667,1
+37,4500,Salaried,High School,673,1
+50,22000,Salaried,Master,616,1
+33,12100,Self-Employed,Bachelor,654,0
+52,18100,Salaried,Bachelor,653,1
+31,18600,Salaried,Master,747,1
+47,1500,Unemployed,High School,822,1
+51,21600,Salaried,Bachelor,729,1
+35,16200,Self-Employed,Bachelor,626,1
+46,17600,Salaried,Bachelor,677,1
+63,14200,Salaried,Bachelor,801,1
+51,21600,Self-Employed,Bachelor,636,1
+42,13600,Salaried,Bachelor,526,0
+27,4700,Freelancer,High School,446,0
+25,10600,Salaried,Bachelor,682,1
+35,,Salaried,Master,677,1
+63,22100,Freelancer,Bachelor,533,0
+31,15700,Self-Employed,,734,1
+22,7600,Self-Employed,Bachelor,496,0
+27,,Salaried,Master,618,1
+61,27900,Self-Employed,Master,680,1
+30,5900,Salaried,High School,589,0
+35,6800,Salaried,High School,592,0
+62,46000,Freelancer,PhD,676,1
+,6800,Salaried,High School,761,1
+33,15200,Salaried,Bachelor,636,1
+62,9300,Salaried,High School,588,0
+22,4600,Freelancer,High School,593,0
+24,21000,Salaried,Master,580,0
+54,,Salaried,High School,583,0
+59,11300,Self-Employed,High School,603,0
+46,17800,Freelancer,Master,634,1
+44,9500,Salaried,High School,660,0
+36,2500,Unemployed,Master,698,0
+24,20600,Freelancer,Master,629,0
+54,,Self-Employed,Bachelor,669,0
+35,33000,Salaried,PhD,657,1
+59,1500,Unemployed,,558,0
+49,13100,Salaried,Bachelor,655,0
+,14300,Self-Employed,High School,737,1
+23,6800,Salaried,High School,631,0
+54,19300,Salaried,Bachelor,646,0
+59,8500,Self-Employed,High School,809,1
+53,17000,Salaried,Bachelor,572,1
+55,2400,Unemployed,Bachelor,608,0
+38,24400,Self-Employed,Master,603,0
+51,19500,Salaried,Master,596,0
+48,4900,Unemployed,Master,696,1
+48,25500,Salaried,Master,642,1
+63,29300,Self-Employed,Bachelor,641,1
+52,11100,Salaried,Bachelor,646,1
+21,1500,Unemployed,Bachelor,502,0
+51,6900,Salaried,High School,664,1
+39,14400,Self-Employed,High School,481,0
+24,21000,Salaried,Master,580,0
+29,25900,Salaried,PhD,609,1
+54,,Self-Employed,Bachelor,669,0
+60,17600,Freelancer,Master,609,0
+61,24700,Salaried,Bachelor,675,1
+24,2700,Unemployed,PhD,645,0
+46,29300,Salaried,PhD,632,1
+59,24300,Self-Employed,Master,631,1
+55,13400,Freelancer,Bachelor,684,1
+32,11000,Freelancer,Bachelor,721,1
+58,2600,Unemployed,Bachelor,511,0
+21,5200,Salaried,High School,704,1
+42,1500,Unemployed,Bachelor,569,0
+47,8900,Salaried,Bachelor,665,0
+33,27300,Salaried,PhD,548,1
+38,8700,Salaried,Bachelor,702,0
+63,16000,Salaried,Bachelor,592,0
+38,30800,Self-Employed,PhD,785,1
+24,5300,Salaried,High School,766,1
+34,14000,Freelancer,Bachelor,739,1
+46,1900,Unemployed,Bachelor,723,0
+26,13900,Salaried,Bachelor,669,1
+61,34000,Freelancer,Master,621,1
+34,8600,Freelancer,High School,580,0
+60,19800,Freelancer,Master,619,1
+21,13500,Salaried,Bachelor,574,0
+57,1500,Unemployed,High School,523,0
+28,9200,Freelancer,Bachelor,647,0
+51,13200,Salaried,Bachelor,682,1
+48,21500,Self-Employed,Bachelor,580,0
+24,10900,Salaried,Master,775,1
+33,,Freelancer,Bachelor,669,0
+40,17900,Salaried,Bachelor,,0
+54,18600,Salaried,Bachelor,747,1
+55,6500,Salaried,High School,679,1
+65,40400,Salaried,PhD,631,1
+35,7800,Salaried,High School,757,1
+39,26700,Salaried,PhD,552,1
+59,8200,Freelancer,,,1
+35,24000,Salaried,Master,773,1
+23,13100,Self-Employed,Bachelor,645,0
+23,14800,Self-Employed,Bachelor,638,0
+43,16200,Freelancer,Bachelor,490,0
+62,6200,Freelancer,High School,669,0
+65,40400,Salaried,PhD,631,1
+64,15100,Salaried,Bachelor,706,1
+64,9100,Salaried,High School,566,1
+25,8300,Salaried,Bachelor,627,0
+35,33000,Salaried,PhD,657,1
+33,14800,Salaried,Bachelor,581,0
+43,9400,Freelancer,Bachelor,545,0
+48,13500,Salaried,Bachelor,707,1
+32,14900,Self-Employed,Bachelor,514,0
+57,6700,Salaried,High School,572,1
+58,,Freelancer,Bachelor,,1
+62,1600,Unemployed,High School,699,0
+58,3300,Unemployed,Bachelor,608,0
+54,19300,Self-Employed,Bachelor,464,0
+24,37500,Salaried,,,1
+47,2000,Unemployed,Bachelor,798,0
+,3700,Unemployed,Master,650,0
+37,16600,Salaried,,,0
+30,5800,Salaried,High School,740,1
+29,8200,,High School,,0
+,4300,Unemployed,PhD,457,0
+30,14600,Salaried,Bachelor,662,1
+58,6600,Freelancer,High School,635,1
+64,8700,Salaried,Bachelor,,1
+60,3900,Unemployed,Master,726,0
+41,14200,Salaried,Bachelor,495,0
+26,1700,Unemployed,Master,680,0
+43,19200,Freelancer,Bachelor,608,0
+54,30300,Self-Employed,Master,661,1
+28,,Self-Employed,Bachelor,584,1
+27,,Salaried,Master,618,1
+,16900,Salaried,Bachelor,621,1
+36,6800,Salaried,High School,533,0
+28,7300,Salaried,High School,618,0
+34,10200,Self-Employed,Bachelor,653,0
+26,6700,Salaried,High School,585,0
+61,13000,Salaried,Bachelor,681,1
+56,1500,Unemployed,Bachelor,673,0
+57,24300,Salaried,Master,,1
+58,17400,Salaried,Master,461,0
+36,9100,Salaried,Bachelor,717,1
+22,3100,Freelancer,High School,669,0
+37,16600,Salaried,,,0
+33,22900,Freelancer,Master,560,1
+55,21200,Freelancer,Master,501,0
+42,20400,Self-Employed,Bachelor,648,1
+28,,Freelancer,Bachelor,686,1
+53,27600,Self-Employed,Master,714,1
+38,9900,Salaried,High School,799,1
+38,1500,Unemployed,High School,691,0
+27,9300,Freelancer,Bachelor,750,1
+46,8800,Self-Employed,High School,706,1
+31,18100,Freelancer,Bachelor,760,1
+,,Freelancer,High School,725,1
+43,16400,Freelancer,Master,713,1
+63,19400,Salaried,Bachelor,589,0
+24,2000,Unemployed,Bachelor,593,0
+55,25800,Salaried,Bachelor,574,1
+58,6600,Freelancer,High School,635,1
+48,7500,Salaried,High School,618,0
+47,18700,Freelancer,Bachelor,629,0
+56,8500,Salaried,,476,0
+39,17300,Self-Employed,Bachelor,849,1
+24,11500,Salaried,Bachelor,751,1
+40,7400,Freelancer,High School,717,1
+48,37800,Self-Employed,Master,623,1
+40,10800,Self-Employed,High School,751,1
+55,12600,Self-Employed,High School,645,1
+,,Self-Employed,Master,614,1
+46,4100,Freelancer,High School,560,0
+55,12600,,Master,683,1
+56,24200,Self-Employed,Master,571,0
+42,18800,Self-Employed,Bachelor,598,0
+25,27500,Salaried,PhD,587,1
+44,7900,Salaried,High School,850,1
+52,9700,Freelancer,Bachelor,740,1
+30,1500,Unemployed,Bachelor,822,1
+21,15800,Self-Employed,Bachelor,555,1
+46,12300,Salaried,Bachelor,740,1
+44,14900,,Bachelor,846,1
+33,1700,Unemployed,Bachelor,735,0
+39,2100,Unemployed,Bachelor,747,1
+42,9300,Salaried,Bachelor,729,1
+47,15600,Salaried,Bachelor,720,0
+37,3000,Unemployed,Master,639,0
+48,25100,Self-Employed,Master,739,1
+57,,Unemployed,High School,638,0
+,15500,Salaried,Master,,1
+55,8800,Self-Employed,High School,579,1
+43,19200,Freelancer,Bachelor,608,0
+30,17700,Freelancer,Master,571,1
+35,15500,Salaried,Bachelor,693,0
+44,10000,Self-Employed,High School,726,1
+29,,Freelancer,Master,,1
+59,14200,Salaried,Bachelor,654,1
+54,7900,Salaried,Bachelor,740,1
+53,13800,Salaried,Bachelor,586,0
+38,7200,Salaried,High School,674,1
+35,2900,Unemployed,Bachelor,654,0
+52,14500,Self-Employed,Bachelor,715,1
+21,5000,Salaried,High School,748,1
+60,3800,Salaried,High School,594,0
+23,8700,Salaried,Bachelor,556,0
+33,17100,Salaried,Bachelor,518,0
+65,10400,Freelancer,Bachelor,548,0
+37,9400,Salaried,Bachelor,788,1
+39,43300,Self-Employed,PhD,619,1
+59,20400,Self-Employed,Bachelor,658,1
+24,6600,Salaried,High School,850,1
+49,1500,Unemployed,Bachelor,664,1
+38,24400,Self-Employed,Master,603,0
+61,2900,,Bachelor,460,0
+32,8000,Freelancer,High School,799,1
+48,15800,Salaried,Bachelor,528,0
+62,15500,Freelancer,PhD,764,1
+63,11700,,Master,589,0
+24,13000,Salaried,Bachelor,616,1
+65,10400,Freelancer,Bachelor,548,0
+63,27300,Salaried,Master,639,1
+48,,Freelancer,Master,687,0
+63,29300,Self-Employed,Bachelor,641,1
+52,20900,Self-Employed,Bachelor,596,1
+60,17600,Freelancer,Master,609,0
+29,19100,Salaried,Master,616,1
+53,3400,Unemployed,Master,850,0
+45,7800,Freelancer,High School,667,0
+56,1500,,High School,569,0
+40,8300,Salaried,Bachelor,591,1
+30,14800,Self-Employed,Bachelor,552,0
